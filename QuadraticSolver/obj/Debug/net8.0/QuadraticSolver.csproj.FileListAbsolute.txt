@@ -1,0 +1,11 @@
+C:\Users\msi-nb\OneDrive\Belgeler\quadraticsolver\QuadraticSolver\bin\Debug\net8.0\QuadraticSolver.deps.json
+C:\Users\msi-nb\OneDrive\Belgeler\quadraticsolver\QuadraticSolver\bin\Debug\net8.0\QuadraticSolver.dll
+C:\Users\msi-nb\OneDrive\Belgeler\quadraticsolver\QuadraticSolver\bin\Debug\net8.0\QuadraticSolver.pdb
+C:\Users\msi-nb\OneDrive\Belgeler\quadraticsolver\QuadraticSolver\obj\Debug\net8.0\QuadraticSolver.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\msi-nb\OneDrive\Belgeler\quadraticsolver\QuadraticSolver\obj\Debug\net8.0\QuadraticSolver.AssemblyInfoInputs.cache
+C:\Users\msi-nb\OneDrive\Belgeler\quadraticsolver\QuadraticSolver\obj\Debug\net8.0\QuadraticSolver.AssemblyInfo.cs
+C:\Users\msi-nb\OneDrive\Belgeler\quadraticsolver\QuadraticSolver\obj\Debug\net8.0\QuadraticSolver.csproj.CoreCompileInputs.cache
+C:\Users\msi-nb\OneDrive\Belgeler\quadraticsolver\QuadraticSolver\obj\Debug\net8.0\QuadraticSolver.dll
+C:\Users\msi-nb\OneDrive\Belgeler\quadraticsolver\QuadraticSolver\obj\Debug\net8.0\refint\QuadraticSolver.dll
+C:\Users\msi-nb\OneDrive\Belgeler\quadraticsolver\QuadraticSolver\obj\Debug\net8.0\QuadraticSolver.pdb
+C:\Users\msi-nb\OneDrive\Belgeler\quadraticsolver\QuadraticSolver\obj\Debug\net8.0\ref\QuadraticSolver.dll
